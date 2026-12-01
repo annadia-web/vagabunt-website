@@ -7,190 +7,209 @@
 
 <title>VAGABUNT – Coming soon</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #fffcf7;
-  color: #000000;
-  font-family: 'Poppins', sans-serif;
-  text-align: center;
+    margin: 0;
+    background: #fffcf7;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
 }
 
 main {
-  max-width: 800px;
-  margin: auto;
-  padding: 60px 24px 30px;
+    max-width: 1000px;
+    min-height: 100svh;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.symbol {
+    display: block;
+    width: 110px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.wordmark {
+    width: 320px;
+    max-width: 100%;
+    height: 65px;
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto 25px;
+}
+
+.wordmark img {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 h1 {
-  font-size: clamp(22px, 4vw, 32px);
-  font-weight: 400;
-  line-height: 1.5;
-  margin: 0 0 76px;
-}
-
-.logo {
-  display: block;
-  width: 340px;
-  max-width: 85%;
-  height: auto;
-  margin: 0 auto 25px;
-}
-
-.brand {
-  color: #98804e;
-  font-size: 36px;
-  letter-spacing: 5px;
-  margin-bottom: 25px;
+    font-size: clamp(18px, 4vw, 25px);
+    font-weight: 400;
+    margin: 0 0 25px;
 }
 
 .loading {
-  color: #98804e;
-  font-size: 12px;
-  letter-spacing: 5px;
+    color: #98804e;
+    font-size: 11px;
+    letter-spacing: 5px;
 }
 
 .bar {
-  width: 130px;
-  height: 3px;
-  background: #bc8f8f;
-  margin: 15px auto 76px;
-  border-radius: 5px;
-  overflow: hidden;
+    width: 120px;
+    height: 2px;
+    background: #e6ddce;
+    margin: 10px auto 25px;
+    overflow: hidden;
 }
 
 .bar::after {
-  content: "";
-  display: block;
-  width: 65%;
-  height: 100%;
-  background: #98804e;
+    content: "";
+    display: block;
+    width: 55%;
+    height: 100%;
+    background: #98804e;
+    animation: loading 2.5s infinite ease-in-out;
 }
 
-p {
-  font-size: 15px;
-  font-weight: 300;
-  line-height: 1.7;
-  margin: 8px 0;
+@keyframes loading {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(190%);
+    }
 }
 
 .start {
-  margin-top: 20px;
-  font-size: 12px;
-  letter-spacing: 3px;
-  font-weight: 400;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin: 0;
 }
 
 .line {
-  width: 45px;
-  height: 1px;
-  background: #98804e;
-  margin: 40px auto;
+    width: 40px;
+    height: 1px;
+    background: #98804e;
+    margin: 25px auto;
 }
 
 h2 {
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.5;
-  margin: 0 0 12px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: 1.5;
+    margin: 0 0 20px;
 }
 
 .button {
-  display: inline-block;
-  background: #98804e;
-  color: #fffcf7;
-  padding: 14px 32px;
-  margin-top: 22px;
-  border-radius: 4px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  transition: background 0.3s;
+    display: inline-block;
+    background: #98804e;
+    color: #fffcf7;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 .button:hover {
-  background: #806b40;
+    background: #806b40;
 }
 
 .socials {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
-  margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 25px;
 }
 
 .socials a {
-  color: #98804e;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  transition: color 0.3s;
-}
-
-.socials a:hover {
-  color: #bc8f8f;
+    color: #98804e;
 }
 
 .socials svg {
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
-footer {
-  margin-top: 35px;
-  font-size: 11px;
-  color: #98804e;
+@media (max-width: 600px) {
+
+    h2 {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .wordmark {
+        width: 280px;
+    }
 }
 
-footer a {
-  color: inherit;
-  text-decoration: none;
-}
-main {
-    padding: 20px 20px 15px;
+@media (max-height: 650px) {
+
+    main {
+        padding: 12px 16px;
+    }
+
+    .symbol {
+        width: 90px;
+    }
+
+    .wordmark {
+        margin-bottom: 15px;
+    }
+
+    h1 {
+        margin-bottom: 18px;
+    }
+
+    .bar {
+        margin-bottom: 18px;
+    }
+
+    .line {
+        margin: 18px auto;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+    }
+
+    .socials {
+        margin-top: 18px;
+    }
 }
 
-h1 {
-    margin-bottom: 25px;
+@media (prefers-reduced-motion: reduce) {
+
+    .bar::after {
+        animation: none;
+    }
 }
 
-main img[src="logo.klein.png"] {
-    width: 130px !important;
-    margin: 0 auto 5px !important;
-}
-
-main img[src="logo.png"] {
-    margin: 0 auto 10px !important;
-    max-height: 100px;
-    object-fit: contain;
-}
-
-.loading {
-    margin-top: 10px;
-}
-
-.bar {
-    margin-bottom: 20px;
-}
-
-footer {
-    margin-top: 15px;
-}
 </style>
 </head>
 
@@ -198,20 +217,19 @@ footer {
 
 <main>
 
-<h1>Hier entsteht etwas Besonderes.</h1>
-
 <img src="logo.klein.png"
      alt="VAGABUNT Symbol"
-     style="display:block; width:120px; max-width:80%; height:auto; margin:0 auto 15px;">
+     class="symbol">
 
-<img src="logo.png"
-     alt="VAGABUNT"
-     style="display:block; width:300px; max-width:85%; height:auto; margin:0 auto 35px;">
+<div class="wordmark">
+    <img src="logo.png" alt="Vagabunt">
+</div>
+
+<h1>Eine Idee, die ins Rollen kommt.</h1>
+
 <div class="loading">LOADING ...</div>
 
 <div class="bar"></div>
-
-<p>Eine Idee, die ins Rollen kommt.</p>
 
 <p class="start">AB FRÜHLING 2027</p>
 
@@ -219,61 +237,50 @@ footer {
 
 <h2>Unser mobiles Café auf deinem Event?</h2>
 
-<p>Wir freuen uns schon jetzt auf deine Anfrage!</p>
-
 <a class="button"
-href="mailto:anna@vagabunt.at?subject=Eventanfrage%20VAGABUNT">
-Kontaktiere uns
+   href="mailto:anna@vagabunt.at?subject=Eventanfrage%20VAGABUNT">
+    Kontaktiere uns
 </a>
 
 <div class="socials">
 
-<!-- Instagram -->
+    <a href="https://www.instagram.com/vagabunt.at/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
 
-<a href="https://www.instagram.com/vagabunt.at/"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.8"/>
+        </svg>
+    </a>
 
-<svg viewBox="0 0 24 24">
-<rect x="3" y="3" width="18" height="18" rx="5"/>
-<circle cx="12" cy="12" r="4"/>
-<circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
-</svg>
+    <a href="mailto:anna@vagabunt.at"
+       aria-label="E-Mail">
 
-</a>
+        <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="M2 6l10 7L22 6"/>
+        </svg>
+    </a>
 
-<!-- E-Mail -->
+    <a href="tel:+4368181397464"
+       aria-label="Telefon">
 
-<a href="mailto:anna@vagabunt.at"
-aria-label="E-Mail">
-
-<svg viewBox="0 0 24 24">
-<rect x="2" y="4" width="20" height="16" rx="2"/>
-<path d="M2 6l10 7L22 6"/>
-</svg>
-
-</a>
-
-<!-- Telefon -->
-
-<a href="tel:+4368181397464"
-aria-label="Telefon">
-
-<svg viewBox="0 0 24 24">
-<path d="M22 16.9v3a2 2 0 0 1-2.2 2
-19.8 19.8 0 0 1-8.6-3.1
-19.5 19.5 0 0 1-6-6
-19.8 19.8 0 0 1-3.1-8.7
-A2 2 0 0 1 4.1 2h3
-a2 2 0 0 1 2 1.7
-l.6 3.4a2 2 0 0 1-.6 2.1
-L7.8 10.5a16 16 0 0 0 5.7 5.7
-l1.3-1.3a2 2 0 0 1 2.1-.6
-l3.4.6a2 2 0 0 1 1.7 2z"/>
-</svg>
-
-</a>
+        <svg viewBox="0 0 24 24">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2
+            19.8 19.8 0 0 1-8.6-3.1
+            19.5 19.5 0 0 1-6-6
+            19.8 19.8 0 0 1-3.1-8.7
+            A2 2 0 0 1 4.1 2h3
+            a2 2 0 0 1 2 1.7
+            l.6 3.4a2 2 0 0 1-.6 2.1
+            L7.8 10.5a16 16 0 0 0 5.7 5.7
+            l1.3-1.3a2 2 0 0 1 1.7-.5
+            l3.4.6a2 2 0 0 1 1.7 2z"/>
+        </svg>
+    </a>
 
 </div>
 
