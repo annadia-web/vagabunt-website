@@ -48,20 +48,21 @@ main {
 }
 
 .wordmark {
-    position: relative;
     width: 100%;
-    height: clamp(85px, 19svh, 150px);
+    height: auto;
     flex-shrink: 0;
+    margin: 0 auto 15px;
+    overflow: visible;
 }
 
 .wordmark img {
-    position: absolute;
-    width: clamp(450px, 120svh, 1000px);
-    max-width: none;
+    display: block;
+    position: static;
+    width: clamp(280px, 65svh, 520px);
+    max-width: 90%;
     height: auto;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    margin: 0 auto;
+    transform: none;
 }
 
 /* UNTERE 40 PROZENT */
@@ -210,7 +211,7 @@ h2 {
          class="symbol">
 
     <div class="wordmark">
-        <img src="logo.png" alt="Vagabunt">
+        <img src="Vagabunt.svg" alt="Vagabunt">
     </div>
 
 </section>
