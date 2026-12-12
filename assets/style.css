@@ -594,3 +594,11 @@ strong { font-weight: 500; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Solange noch keine Fotos da sind: Platzhalter zeigen Terrazzo statt Text */
+.platzhalter {
+  background: var(--creme) url("terrazzo.svg") center / 420px;
+  font-size: 0;
+  min-height: 260px;
+}
+.platzhalter::before { display: none; }
