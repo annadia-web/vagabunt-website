@@ -613,3 +613,13 @@ strong { font-weight: 500; }
   padding: 28px 28px 30px;
 }
 .hinweis p { margin-bottom: 22px; }
+
+/* Über mich: durchgehender Text mit Fotospalte */
+.zweispaltig.oben { align-items: start; }
+.fliesstext .knopf-reihe { margin-top: 30px; }
+.fotospalte { display: grid; gap: 22px; position: sticky; top: 100px; }
+.fotospalte .foto { aspect-ratio: 4 / 5; }
+@media (max-width: 860px) {
+  .fotospalte { position: static; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .fotospalte .foto:first-child { grid-column: 1 / -1; }
+}
