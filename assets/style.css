@@ -256,7 +256,8 @@ strong { font-weight: 500; }
 
 .held-text h1 { margin-bottom: .4em; }
 
-.held-text .einleitung { margin-bottom: 30px; }
+.held-text .einleitung { margin-bottom: 16px; }
+.held-text .einleitung:last-of-type { margin-bottom: 30px; }
 
 .abzeichen {
   display: inline-block;
