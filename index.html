@@ -1,317 +1,146 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>VAGABUNT – Coming soon</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<style>
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #fffcf7;
-    color: #000000;
-    font-family: 'Poppins', sans-serif;
-    text-align: center;
-    overflow-x: hidden;
-}
-
-main {
-    min-height: 100svh;
-}
-
-/* OBERE 60 PROZENT */
-
-.brand {
-    height: 60svh;
-    min-height: 230px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 20px;
-}
-
-.symbol {
-    display: block;
-    width: clamp(91px, 25.2svh, 210px);
-    height: auto;
-    max-width: 56vw;
-}
-
-.wordmark {
-    width: 100%;
-    height: auto;
-    flex-shrink: 0;
-    margin: 0 auto 15px;
-    overflow: visible;
-}
-
-.wordmark img {
-    display: block;
-    position: static;
-    width: clamp(280px, 65svh, 520px);
-    max-width: 90%;
-    height: auto;
-    margin: 0 auto;
-    transform: none;
-}
-
-/* UNTERE 40 PROZENT */
-
-.information {
-    position: relative;
-    min-height: 40svh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 43px 20px 15px;
-}
-
-h1, h2 {
-    font-size: 18px;
-    font-weight: 400;
-    letter-spacing: 0.5px;
-    line-height: 1.5;
-    margin: 0;
-}
-
-h1 {
-    margin-bottom: 12px;
-}
-
-.loading {
-    color: #98804e;
-    font-size: 10px;
-    letter-spacing: 5px;
-}
-
-.bar {
-    width: 120px;
-    height: 2px;
-    background: #e6ddce;
-    margin: 7px auto 12px;
-    overflow: hidden;
-}
-
-.bar::after {
-    content: "";
-    display: block;
-    width: 55%;
-    height: 100%;
-    background: #98804e;
-    animation: loading 2.5s infinite ease-in-out;
-}
-
-@keyframes loading {
-    0% {
-        transform: translateX(-100%);
-    }
-
-    100% {
-        transform: translateX(190%);
-    }
-}
-
-.start {
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 3px;
-    margin: 0;
-}
-
-.line {
-    width: 40px;
-    height: 1px;
-    background: #98804e;
-    margin: 12px auto;
-}
-
-h2 {
-    margin-bottom: 12px;
-}
-
-.button {
-    display: inline-block;
-    background: #98804e;
-    color: #fffcf7;
-    text-decoration: none;
-    padding: 9px 25px;
-    border-radius: 4px;
-    font-size: 13px;
-    font-weight: 500;
-}
-
-.button:hover {
-    background: #806b40;
-}
-
-.socials {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 12px;
-}
-
-.socials a {
-    color: #98804e;
-}
-
-.socials svg {
-    width: 21px;
-    height: 21px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.6;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-
-@media (max-width: 600px) {
-
-    .symbol {
-        width: min(230px, 55vw, 36svh);
-    }
-
-    .wordmark img {
-        width: min(750px, 210vw);
-    }
-
-    h1, h2 {
-        font-size: 16px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .bar::after {
-        animation: none;
-    }
-}
-.brand {
-    position: relative;
-}
-
-.brand::after {
-    content: "";
-    display: block;
-    width: 100vw;
-    height: 2px;
-    background: #98804e;
-    margin-top: 10px;
-}
-
-.wordmark {
-    margin-bottom: 0;
-}
-
-.information {
-    padding-top: 35px;
-}
-
-.symbol {
-    width: clamp(81.9px, 22.68vh, 189px);
-    max-width: 72vw;
-}
-
-.information {
-    padding-top: 5px;
-    justify-content: flex-start;
-}
-</style>
+<title>vagabunt – dein mobiles Café in Vorarlberg</title>
+<meta name="description" content="vagabunt ist ein mobiles Café aus Nenzing: Bio-Barista-Kaffee, frische Waffeln und Eis für Hochzeiten, Firmenfeiern, Märkte und Feste in Vorarlberg. Ab Frühling 2027.">
+<meta name="theme-color" content="#FFFCF7">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=lora:400,500,500i|poppins:300,400,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
 
+<header class="kopf">
+  <div class="wrap">
+    <a class="wortmarke" href="index.html" aria-label="vagabunt – zur Startseite">vagabunt</a>
+    <button class="menue-knopf" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html" aria-current="page">Start</a></li><li><a href="angebot.html">Angebot</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="kontakt.html">Kontakt</a></li>
+        <li><a class="knopf" href="https://wa.me/4368181397464?text=Hallo%20vagabunt!%20Ich%20interessiere%20mich%20f%C3%BCr%20euer%20mobiles%20Caf%C3%A9%20und%20w%C3%BCrde%20gerne%20mehr%20erfahren." target="_blank" rel="noopener">Anfragen</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main>
-
-<section class="brand">
-
-    <img src="logo.klein.png"
-         alt="VAGABUNT Symbol"
-         class="symbol">
-
-    <div class="wordmark">
-        <img src="Vagabunt.svg" alt="Vagabunt">
+<section class="held">
+  <div class="wrap">
+    <div class="held-text">
+      <span class="abzeichen">Ab Frühling 2027</span>
+      <h1>Guter Kaffee, der zu dir kommt.</h1>
+      <p class="einleitung">vagabunt ist ein mobiles Café aus Nenzing. Mit unserem Kaffeeanhänger bringen wir Bio-Kaffee aus der Siebträgermaschine, frische Waffeln und Eis zu deinem Fest – ob Hochzeit, Firmenfeier oder Markt.</p>
+      <div class="knopf-reihe">
+        <a class="knopf" href="https://wa.me/4368181397464?text=Hallo%20vagabunt!%20Ich%20interessiere%20mich%20f%C3%BCr%20euer%20mobiles%20Caf%C3%A9%20und%20w%C3%BCrde%20gerne%20mehr%20erfahren." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5C6.75 2.5 2.5 6.4 2.5 11.2c0 2.5 1.15 4.75 3 6.33L4.6 21.5l4.3-2.1c.98.27 2.02.42 3.1.42 5.25 0 9.5-3.9 9.5-8.7S17.25 2.5 12 2.5z"/></svg> Jetzt anfragen</a>
+        <a class="knopf hell" href="angebot.html">Zum Angebot</a>
+      </div>
+      <p class="claim">KAFFEE • GENUSS • BEGEGNUNG</p>
     </div>
-
+    <div class="held-bild">
+      <div class="rahmen terrazzo" aria-hidden="true"></div>
+      <div class="platzhalter">Foto: Kaffeeanhänger oder<br>Anna an der Maschine</div>
+    </div>
+  </div>
 </section>
 
-<section class="information">
-
-    <h1>Eine Idee, die ins Rollen kommt.</h1>
-
-    <div class="loading">LOADING ...</div>
-
-    <div class="bar"></div>
-
-    <p class="start">FRÜHLING 2027</p>
-
-    <div class="line"></div>
-
-    <h2>Ein mobiles Café für dein Event?</h2>
-
-    <a class="button"
-       href="https://wa.me/4368181397464?text=Hallo%20VAGABUNT!%20Ich%20interessiere%20mich%20für%20euer%20mobiles%20Café%20und%20würde%20gerne%20mehr%20erfahren.">
-        Anfragen
-    </a>
-
-    <div class="socials">
-
-        <a href="https://www.instagram.com/vagabunt.at/"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="Instagram">
-
-            <svg viewBox="0 0 24 24">
-                <rect x="3" y="3" width="18" height="18" rx="5"/>
-                <circle cx="12" cy="12" r="4"/>
-                <circle cx="17.5" cy="6.5" r="0.8"/>
-            </svg>
-
-        </a>
-
-        <a href="mailto:anna@vagabunt.at"
-           aria-label="E-Mail">
-
-            <svg viewBox="0 0 24 24">
-                <rect x="2" y="4" width="20" height="16" rx="2"/>
-                <path d="M2 6l10 7L22 6"/>
-            </svg>
-
-        </a>
-
-        <a href="tel:+4368181397464"
-           aria-label="Telefon">
-
-            <svg viewBox="0 0 24 24">
-                <path d="M22 16.9v3a2 2 0 0 1-2.2 2
-                19.8 19.8 0 0 1-8.6-3.1
-                19.5 19.5 0 0 1-6-6
-                19.8 19.8 0 0 1-3.1-8.7
-                A2 2 0 0 1 4.1 2h3
-                a2 2 0 0 1 2 1.7
-                l.6 3.4a2 2 0 0 1-.6 2.1
-                L7.8 10.5a16 16 0 0 0 5.7 5.7
-                l1.3-1.3a2 2 0 0 1 1.7-.5
-                l3.4.6a2 2 0 0 1 1.7 2z"/>
-            </svg>
-
-        </a>
-
+<section class="bereich sand">
+  <div class="wrap zentriert">
+    <span class="vorzeile">Was dich erwartet</span>
+    <h2>Ein kleines Café auf Rädern</h2>
+    <p class="einleitung">Wir kommen mit allem, was es braucht, stellen auf und kümmern uns um deine Gäste. Du musst dich um nichts kümmern – außer ums Genießen.</p>
+    <div class="karten">
+      <div class="karte"><div class="punkt" style="background:var(--terrakotta)"></div><h3>Bio-Kaffee</h3><p>Espresso, Cappuccino und Co. frisch aus der Siebträgermaschine. Pflanzliche Milch gibt's ohne Aufpreis.</p></div>
+      <div class="karte"><div class="punkt" style="background:var(--senfgold)"></div><h3>Frische Waffeln</h3><p>Warm aus dem Eisen, auch vegan und mit saisonalen Toppings.</p></div>
+      <div class="karte"><div class="punkt" style="background:var(--altrosa)"></div><h3>Eis &amp; Limonaden</h3><p>Kolibri Eis und Limonaden aus der Region – perfekt für warme Tage.</p></div>
     </div>
+  </div>
+</section>
 
+<section class="bereich">
+  <div class="wrap zweispaltig">
+    <div class="platzhalter">Foto: Gäste mit Kaffee<br>bei einem Fest</div>
+    <div>
+      <span class="vorzeile">Für deinen Anlass</span>
+      <h2>Wo wir hinpassen</h2>
+      <p>Ob ihr zu zwanzigst oder zu zweihundert feiert: Ein guter Kaffee bringt Menschen zusammen. Darum sind wir überall dort gerne dabei, wo Leute aufeinandertreffen.</p>
+      <ul class="anlaesse">
+        <li>Hochzeiten</li><li>Geburtstage &amp; Familienfeste</li><li>Firmenfeiern</li><li>Messen</li><li>Märkte</li><li>Festivals</li><li>Kultur &amp; Sport</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bereich sand">
+  <div class="wrap zweispaltig umgekehrt">
+    <div class="platzhalter">Foto: Porträt von Anna</div>
+    <div>
+      <span class="vorzeile">Hinter vagabunt</span>
+      <h2>Hallo, ich bin Anna.</h2>
+      <p>Kinderkrankenschwester, Mama von zwei Kindern und schon lange in der Gastronomie zu Hause. Nach einem Jahr im Camper quer durch Mittelamerika und die USA war klar: Ich will etwas Eigenes machen, das Menschen zusammenbringt.</p>
+      <a class="knopf hell" href="ueber-mich.html">Mehr über mich</a>
+    </div>
+  </div>
+</section>
+
+<section class="bereich">
+  <div class="wrap">
+    <div class="aufruf terrazzo">
+      <div class="aufruf-innen">
+        <h2>Ein mobiles Café für dein Event?</h2>
+        <p class="einleitung">Schreib mir einfach auf WhatsApp, wann und wo du feierst und wie viele Gäste ihr seid. Ich melde mich mit einem Angebot bei dir.</p>
+        <div class="knopf-reihe">
+          <a class="knopf" href="https://wa.me/4368181397464?text=Hallo%20vagabunt!%20Ich%20interessiere%20mich%20f%C3%BCr%20euer%20mobiles%20Caf%C3%A9%20und%20w%C3%BCrde%20gerne%20mehr%20erfahren." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5C6.75 2.5 2.5 6.4 2.5 11.2c0 2.5 1.15 4.75 3 6.33L4.6 21.5l4.3-2.1c.98.27 2.02.42 3.1.42 5.25 0 9.5-3.9 9.5-8.7S17.25 2.5 12 2.5z"/></svg> Per WhatsApp anfragen</a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 </main>
 
+<div class="terrazzo terrazzo-band" aria-hidden="true"></div>
+<footer class="fuss">
+  <div class="wrap">
+    <div>
+      <a class="wortmarke" href="index.html">vagabunt</a>
+      <p>Dein mobiles Café in Vorarlberg.<br>KAFFEE • GENUSS • BEGEGNUNG</p>
+    </div>
+    <div>
+      <h3>Kontakt</h3>
+      <ul>
+        <li><a href="https://wa.me/4368181397464?text=Hallo%20vagabunt!%20Ich%20interessiere%20mich%20f%C3%BCr%20euer%20mobiles%20Caf%C3%A9%20und%20w%C3%BCrde%20gerne%20mehr%20erfahren." target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:hallo@vagabunt.at">hallo@vagabunt.at</a></li>
+        <li><a href="tel:+4368181397464">+43 681 81397464</a></li>
+        <li><a href="https://www.instagram.com/vagabunt.at/" target="_blank" rel="noopener">Instagram @vagabunt.at</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Seiten</h3>
+      <ul>
+        <li><a href="angebot.html">Angebot</a></li>
+        <li><a href="ueber-mich.html">Über mich</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2027 vagabunt · Nenzing, Vorarlberg</span>
+      <span>Ab Frühling 2027 unterwegs</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-fix" href="https://wa.me/4368181397464?text=Hallo%20vagabunt!%20Ich%20interessiere%20mich%20f%C3%BCr%20euer%20mobiles%20Caf%C3%A9%20und%20w%C3%BCrde%20gerne%20mehr%20erfahren." target="_blank" rel="noopener" aria-label="Per WhatsApp anfragen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5C6.75 2.5 2.5 6.4 2.5 11.2c0 2.5 1.15 4.75 3 6.33L4.6 21.5l4.3-2.1c.98.27 2.02.42 3.1.42 5.25 0 9.5-3.9 9.5-8.7S17.25 2.5 12 2.5z"/></svg></a>
+
+<script>
+  const k = document.querySelector('.menue-knopf'), n = document.getElementById('nav');
+  k.addEventListener('click', () => {
+    const auf = n.classList.toggle('offen');
+    document.body.classList.toggle('menue-offen', auf);
+    k.setAttribute('aria-expanded', auf);
+  });
+</script>
 </body>
 </html>
