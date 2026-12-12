@@ -204,8 +204,8 @@ strong { font-weight: 500; }
 
 .terrazzo {
   background-color: var(--creme);
-  background-image: url("terrazzo.svg");
-  background-size: 420px;
+  background-image: url("terrazzo.jpg");
+  background-size: 520px;
 }
 
 .terrazzo-band { height: 26px; }
@@ -598,7 +598,7 @@ strong { font-weight: 500; }
 
 /* Solange noch keine Fotos da sind: Platzhalter zeigen Terrazzo statt Text */
 .platzhalter {
-  background: var(--creme) url("terrazzo.svg") center / 420px;
+  background: var(--creme) url("terrazzo.jpg") center / 520px;
   font-size: 0;
   min-height: 260px;
 }
