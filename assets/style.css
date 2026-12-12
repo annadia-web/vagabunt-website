@@ -603,3 +603,13 @@ strong { font-weight: 500; }
   min-height: 260px;
 }
 .platzhalter::before { display: none; }
+
+/* Hinweis statt Angebotskarte */
+.hinweis {
+  margin-top: 36px;
+  max-width: 640px;
+  background: var(--sand-hell);
+  border-radius: var(--radius);
+  padding: 28px 28px 30px;
+}
+.hinweis p { margin-bottom: 22px; }
